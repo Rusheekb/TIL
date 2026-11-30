@@ -14,13 +14,18 @@ def extract():
     return [aapl, nvda, tsla]
 
 def transform(ti):
-    pull = ti.xcom_pull(task_ids = "extract")
-    double = pull[1]["price"] * 2
-    return double
+    rows = ti.xcom_pull(task_ids = "extract")
+    transformed = [
+        {
+            "ticker": stock["ticker"], "price": stock["price"], "contract_value": stock["price"] * 100
+        }
+        for stock in rows
+    ]
+    return transformed
 
 def load(ti):
-    logg = ti.xcom_pull(task_ids = "transform")
-    log.info(logg)
+    results = ti.xcom_pull(task_ids = "transform")
+    log.info(results)
 
 default_args = {
     "retries": 3,
