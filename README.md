@@ -1,4 +1,4 @@
-# coding-practice
+# TIL — Today I Learned
 
 My hands-on learning log for data engineering and ML tooling. Each top-level folder is one topic; each subfolder inside it is a self-contained exercise or tutorial with its own instructions and dependencies.
 
