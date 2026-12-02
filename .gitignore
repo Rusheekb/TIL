@@ -1,7 +1,40 @@
-logs/
+# --- Secrets & local config ---
+.env
+.env.*
+!.env.example
+airflow.cfg
+
+# --- Python ---
 .venv/
+venv/
 __pycache__/
 *.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Data (keep datasets out of git; document where to download them instead) ---
+data/
+*.csv
+*.parquet
+*.feather
+*.xlsx
+*.h5
+*.hdf5
+
+# --- ML models & experiment output ---
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+runs/
+wandb/
+mlruns/
+
+# --- Tool output ---
+logs/
+
+# --- OS / editor ---
 .DS_Store
-config/airflow.cfg
-.env
+.idea/
+.vscode/

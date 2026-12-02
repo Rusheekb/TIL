@@ -9,6 +9,12 @@ logging.basicConfig(
 
 
 def main():
+    # Never log the key itself - only whether it was provided.
+    if os.environ.get("API_KEY"):
+        logging.info("API_KEY is set")
+    else:
+        logging.warning("API_KEY is not set")
+
     raw = os.environ.get("TICKERS", "AAPL,MSFT")
     tickers = [t.strip() for t in raw.split(",") if t.strip()]
 
