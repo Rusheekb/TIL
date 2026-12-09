@@ -1,0 +1,9 @@
+workflow_name: daily_prices
+schedule: "@daily"
+tasks:
+  - id: extract
+    image: 123 #number, not a string
+    command: python extract.py
+  - id: [a, b] #list, not a string
+    image: practice/loader:1.0
+    command: python load.py

@@ -1,0 +1,7 @@
+workflow_name: self_cycle
+schedule: "@daily"
+tasks:
+  - id: extract
+    image: example/extractor:1.2
+    command: python extract.py
+    depends_on: [extract]

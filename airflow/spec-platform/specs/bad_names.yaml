@@ -1,0 +1,10 @@
+workflow_name: ../evil
+schedule: "@daily"
+tasks:
+  - id: 1st-task
+    image: example/extractor:1.2
+    command: python extract.py
+  - id: load
+    image: example/loader:1.0
+    command: python load.py
+    depends_on: [1st-task]

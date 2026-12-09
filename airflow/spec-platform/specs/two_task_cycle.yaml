@@ -1,0 +1,11 @@
+workflow_name: two_task_cycle
+schedule: "@daily"
+tasks:
+  - id: a
+    image: example/a:1.0
+    command: python a.py
+    depends_on: [b]
+  - id: b
+    image: example/b:1.0
+    command: python b.py
+    depends_on: [a]

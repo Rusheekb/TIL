@@ -1,0 +1,6 @@
+workflow_name: daily_prices
+schedule: "@daily
+tasks:
+  - id: extract
+    image: practice/extractor:1.2
+    command: python extract.py

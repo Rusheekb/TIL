@@ -1,0 +1,8 @@
+workflow_name: daily_prices
+tasks: #missing schedule
+  - id: extract #missing image
+    command: python extract.py
+  - id: load
+    image: example/loader:1.0
+    command: python load.py
+    depends_on: [extract]

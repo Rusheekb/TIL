@@ -1,0 +1,19 @@
+# A runs first, B and C both wait on A, and D waits on both B and C. No cycle.
+workflow_name: diamond
+schedule: "@daily"
+tasks:
+  - id: a
+    image: example/a:1.0
+    command: python a.py
+  - id: b
+    image: example/b:1.0
+    command: python b.py
+    depends_on: [a]
+  - id: c
+    image: example/c:1.0
+    command: python c.py
+    depends_on: [a]
+  - id: d
+    image: example/d:1.0
+    command: python d.py
+    depends_on: [b, c]

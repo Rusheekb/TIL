@@ -1,0 +1,10 @@
+workflow_name: daily_prices
+schedule: "@daily"
+tasks:
+  - id: extract
+    image: example/extractor:1.2
+    command: python extract.py
+  - id: load
+    image: example/loader:1.0
+    command: python load.py
+    depends_on: [extract]
