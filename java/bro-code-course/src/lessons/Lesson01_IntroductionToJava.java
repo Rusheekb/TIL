@@ -1,6 +1,6 @@
-package lesson01_hello;
+package lessons;
 
-public class HelloWorld {
+public class Lesson01_IntroductionToJava {
     public static void main (String[] args){
         System.out.print("Hello, World!");
     }
