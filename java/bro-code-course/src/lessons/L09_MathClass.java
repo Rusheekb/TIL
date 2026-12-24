@@ -1,7 +1,7 @@
 package lessons;
 import java.util.Scanner;
 
-public class Lesson09_MathClass {
+public class L09_MathClass {
     public static void main(String[] args){
 
         System.out.println(Math.PI); // prints value of pi

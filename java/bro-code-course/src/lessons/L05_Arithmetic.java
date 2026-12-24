@@ -1,6 +1,6 @@
 package lessons;
 
-public class Lesson05_Arithmetic {
+public class L05_Arithmetic {
     public static void main(String[] args) {
         
         // Arithmetic Operators

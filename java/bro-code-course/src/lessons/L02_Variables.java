@@ -1,6 +1,6 @@
 package lessons;
 
-public class Lesson02_Variables {
+public class L02_Variables {
     public static void main(String[] args) {
         int age = 30;
         int year = 2025;

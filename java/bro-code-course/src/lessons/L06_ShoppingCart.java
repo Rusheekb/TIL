@@ -2,7 +2,7 @@ package lessons;
 
 import java.util.Scanner;
 
-public class Lesson06_ShoppingCart {
+public class L06_ShoppingCart {
     public static void main(String[] args){
         Scanner scanner = new Scanner(System.in);
 

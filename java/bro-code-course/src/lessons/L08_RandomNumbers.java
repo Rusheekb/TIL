@@ -2,7 +2,7 @@ package lessons;
 
 import java.util.Random;
 
-public class Lesson08_RandomNumbers{
+public class L08_RandomNumbers{
     public static void main(String[] args){
 
         Random random = new Random();

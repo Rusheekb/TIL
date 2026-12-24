@@ -2,7 +2,7 @@ package lessons;
 
 import java.util.Scanner;
 
-public class Lesson03_AreaOfRectangle {
+public class L03_AreaOfRectangle {
     public static void main(String[] args) {
         double width = 0;
         double height = 0;

@@ -1,7 +1,7 @@
 package lessons;
 import java.util.Scanner;
 
-public class Lesson11_CompoundInterestCalculator{
+public class L11_CompoundInterestCalculator{
     public static void main(String[] args){
 
         Scanner scanner = new Scanner(System.in);

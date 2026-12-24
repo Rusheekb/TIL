@@ -2,7 +2,7 @@ package lessons;
 
 import java.util.Scanner;
 
-public class Lesson03_UserInput {
+public class L03_UserInput {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 

@@ -2,7 +2,7 @@ package lessons;
 
 import java.util.Scanner;
 
-public class Lesson07_IfStatements{
+public class L07_IfStatements{
     public static void main(String[] args){
         
         Scanner scanner = new Scanner(System.in);

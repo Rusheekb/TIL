@@ -1,6 +1,6 @@
 package lessons;
 
-public class Lesson13_StringMethods{
+public class L13_StringMethods{
     public static void main(String[] args){
 
         String name = "Bro Code";

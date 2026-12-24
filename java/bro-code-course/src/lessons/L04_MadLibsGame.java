@@ -2,7 +2,7 @@ package lessons;
 
 import java.util.Scanner;
 
-public class Lesson04_MadLibsGame {
+public class L04_MadLibsGame {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 

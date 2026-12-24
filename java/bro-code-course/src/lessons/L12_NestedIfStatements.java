@@ -1,6 +1,6 @@
 package lessons;
 
-public class Lesson12_NestedIfStatements{
+public class L12_NestedIfStatements{
     public static void main (String[] args){
 
         boolean isStudent = true;

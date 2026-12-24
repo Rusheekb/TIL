@@ -8,18 +8,18 @@ One file per lesson in `src/lessons/`, each with its own `main`:
 
 ```
 src/lessons/
-  Lesson01_IntroductionToJava.java
-  Lesson02_Variables.java
-  Lesson03_UserInput.java
+  L01_IntroductionToJava.java
+  L02_Variables.java
+  L03_UserInput.java
   ...
 ```
 
 Every file starts with `package lessons;`, and its class name matches the file name exactly
-(`public class Lesson02_Variables` in `Lesson02_Variables.java`). Numbers come after `Lesson`
+(`public class L02_Variables` in `L02_Variables.java`). Numbers come after `L` (for "lesson")
 because a class name can't start with a digit; two digits keep lesson 10 after lesson 9.
 
 A lesson that needs several classes working together (e.g. `Car` + `Main`) gets its own folder
-and package instead, e.g. `src/lesson15_oop/`, so its class names can't clash with other lessons.
+and package instead, e.g. `src/l20_oop/`, so its class names can't clash with other lessons.
 
 ## Run
 
@@ -29,7 +29,7 @@ From the terminal:
 
 ```bash
 javac -d bin src/lessons/*.java
-java -cp bin lessons.Lesson02_Variables
+java -cp bin lessons.L02_Variables
 ```
 
 Compiled classes go to `bin/` (ignored by git). Put any `.jar` libraries the course uses in `lib/`.

@@ -1,7 +1,7 @@
 package lessons;
 import java.util.Scanner;
 
-public class Lesson14_Substring{
+public class L14_Substring{
     public static void main(String[] args){
         Scanner scanner = new Scanner(System.in);
 

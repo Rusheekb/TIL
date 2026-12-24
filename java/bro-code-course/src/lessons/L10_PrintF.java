@@ -1,6 +1,6 @@
 package lessons;
 
-public class Lesson10_PrintF {
+public class L10_PrintF {
     public static void main(String[] args){
 
         // specifier-character
