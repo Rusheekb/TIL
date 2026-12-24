@@ -9,6 +9,7 @@ My hands-on learning log for data engineering and ML tooling. Each top-level fol
 | **Airflow** | [airflow/stock-pipeline](airflow/stock-pipeline) | Running Airflow with Docker Compose; a stock-data DAG with extract → transform steps |
 | **Docker + Kubernetes** | [docker/extractor](docker/extractor) | Containerising a Python script (slim pinned base image, layer caching, non-root user, env-var config, exit codes), then running it as a Pod (`pod.yaml`): resource requests/limits, restart policy, Secrets via `secretKeyRef`, `securityContext`; debugging ImagePullBackOff, CrashLoopBackOff, OOMKilled and Pending |
 | **Kubernetes** | [kubernetes/nana-mongo-webapp](kubernetes/nana-mongo-webapp) | MongoDB + web app with Deployments, Services, a ConfigMap and a Secret (TechWorld with Nana's crash course) |
+| **Java** | [java/bro-code-course](java/bro-code-course) | Java language fundamentals following Bro Code's course, one package per lesson (plain Java, no build tool) |
 | **Spring Boot** | [spring-boot/amigoscode-intro](spring-boot/amigoscode-intro) | Spring Boot basics following Amigoscode's beginner tutorial (Maven, Spring Web) |
 
 <!-- Add a row here each time you start a new exercise. -->

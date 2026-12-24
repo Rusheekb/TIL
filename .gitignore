@@ -36,6 +36,7 @@ target/
 build/
 .gradle/
 *.class
+bin/
 
 # --- Tool output ---
 logs/
