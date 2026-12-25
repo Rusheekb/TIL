@@ -14,5 +14,7 @@ public class L18_EnhancedSwitches{
             case "Saturday", "Sunday" -> System.out.println("It is the weekend");
             default -> System.out.println(day + " is not a day");
         }
+
+        scanner.close();
     }
 }
