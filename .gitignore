@@ -45,3 +45,8 @@ logs/
 .DS_Store
 .idea/
 .vscode/
+
+# --- Files the Python exercises create ---
+secret.key
+passwords.json
+expenses.json
