@@ -13,10 +13,10 @@ A small desktop app: type a city and see its current temperature, conditions and
 
 Needs Python 3.10 or newer (it uses `match`) and a free OpenWeather API key.
 
+Uses the course's shared environment (see [../README.md](../README.md)). From `bro-code-course/`:
+
 ```bash
-python3 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
 export OPENWEATHER_API_KEY="your-key"
-python weather_app.py
+python weather_app/weather_app.py
 ```
