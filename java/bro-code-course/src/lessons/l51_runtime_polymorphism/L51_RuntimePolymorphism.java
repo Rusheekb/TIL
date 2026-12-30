@@ -18,5 +18,7 @@ public class L51_RuntimePolymorphism{
             animal = new Cat();
             animal.speak();
         }
+
+        scanner.close();
     }
 }
